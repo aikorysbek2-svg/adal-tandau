@@ -1,0 +1,983 @@
+
+/* =========================================
+   АДАЛ ТАҢДАУ — НЕГІЗГІ СТИЛЬ
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #243247;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    color: #123d70;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    max-width: 800px;
+    text-align: center;
+    margin: 0 auto 35px;
+    color: #65758b;
+    font-size: 17px;
+}
+
+
+/* =========================================
+   ЖОҒАРҒЫ МӘЗІР — АҚ ТҮС
+========================================= */
+
+.header {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    min-height: 75px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Логотип алынып тасталды */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 27px;
+    margin-left: auto;
+}
+
+.navigation a {
+    color: #34465c;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #1684d8;
+}
+
+
+/* =========================================
+   БАСТЫ БЕТ
+========================================= */
+
+.hero {
+    background: linear-gradient(135deg, #e4f2ff, #f7fbff);
+    padding: 65px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-label {
+    display: inline-block;
+    background: #d4eaff;
+    color: #1260a5;
+    padding: 9px 18px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    color: #12477d;
+    margin-bottom: 18px;
+}
+
+.hero-text h2 {
+    font-size: 25px;
+    color: #2b5279;
+    margin-bottom: 17px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #62748a;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #1475c5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #0d5798;
+    transform: translateY(-2px);
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.robot-image {
+    width: 100%;
+    max-width: 420px;
+    height: 420px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    filter: drop-shadow(0 15px 20px rgba(25, 80, 130, 0.12));
+}
+
+
+/* =========================================
+   ЖОБА ТУРАЛЫ
+========================================= */
+
+.about {
+    background: #ffffff;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.info-card {
+    background: #ffffff;
+    border: 1px solid #e1eaf4;
+    border-radius: 16px;
+    padding: 27px;
+    box-shadow: 0 5px 20px rgba(30, 70, 110, 0.06);
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(30, 70, 110, 0.12);
+}
+
+.info-card h3 {
+    color: #1769ad;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: #66778b;
+}
+
+.info-card a {
+    display: inline-block;
+    color: #1475c5;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   ЧАТ-БОТ БӨЛІМІ
+========================================= */
+
+.assistant-section {
+    background: #edf5fd;
+}
+
+.chat-container {
+    max-width: 850px;
+    margin: 35px auto 0;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 35px rgba(30, 70, 110, 0.1);
+    border: 1px solid #e1eaf4;
+}
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e8eef5;
+}
+
+.chat-robot {
+    width: 70px;
+    height: 70px;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #eaf3ff;
+    flex-shrink: 0;
+    border: 2px solid #c9e3fa;
+}
+
+.chat-robot-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.chat-title h3 {
+    color: #164d80;
+    font-size: 19px;
+}
+
+.online-status {
+    display: inline-block;
+    color: #209c69;
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+
+/* ХАБАРЛАМАЛАР */
+
+.chat-messages {
+    height: 350px;
+    overflow-y: auto;
+    padding: 20px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 13px 17px;
+    border-radius: 14px;
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    background: #eaf3fc;
+    color: #294966;
+    align-self: flex-start;
+    border-bottom-left-radius: 3px;
+}
+
+.user-message {
+    background: #1475c5;
+    color: white;
+    align-self: flex-end;
+    border-bottom-right-radius: 3px;
+}
+
+.loading-message {
+    color: #70839a;
+    font-style: italic;
+}
+
+
+/* ДАУЫС КҮЙІ */
+
+.voice-status {
+    background: #f0f6fc;
+    border-radius: 9px;
+    padding: 11px 14px;
+    color: #55708a;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   СҰРАҚ ЖІБЕРУ ЖОЛЫ
+========================================= */
+
+.chat-form {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    width: 100%;
+}
+
+.chat-form input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    border: 1px solid #d6e2ef;
+    outline: none;
+    border-radius: 10px;
+    padding: 0 15px;
+    font-size: 15px;
+    background: #fbfdff;
+}
+
+.chat-form input:focus {
+    border-color: #1684d8;
+    box-shadow: 0 0 0 3px rgba(22, 132, 216, 0.1);
+}
+
+.send-button {
+    height: 48px;
+    padding: 0 20px;
+    background: #1475c5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.send-button:hover {
+    background: #0d5798;
+}
+
+.send-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* МИКРОФОН */
+
+.mic-button {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 10px;
+    background: #e5f2ff;
+    color: #1260a5;
+    font-size: 21px;
+    transition: 0.3s;
+}
+
+.mic-button:hover {
+    background: #cce6ff;
+}
+
+.mic-button.active {
+    background: #d9eaff;
+    box-shadow: 0 0 0 4px rgba(20, 117, 197, 0.15);
+}
+
+
+/* =========================================
+   ДАУЫСПЕН СӨЙЛЕСУ БАТЫРМАЛАРЫ
+========================================= */
+
+.voice-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.voice-chat-button,
+.avatar-button {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voice-chat-button {
+    background: #e2f1ff;
+    color: #1260a5;
+}
+
+.voice-chat-button:hover {
+    background: #cce6ff;
+}
+
+.avatar-button {
+    background: #edf0f7;
+    color: #465a74;
+}
+
+.avatar-button:hover {
+    background: #dce5f0;
+}
+
+
+/* =========================================
+   ДАЙЫН СҰРАҚТАР
+========================================= */
+
+.ready-questions {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e8eef5;
+}
+
+.ready-questions h4 {
+    color: #345572;
+    margin-bottom: 12px;
+}
+
+.ready-question {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 11px 14px;
+    margin-bottom: 9px;
+    border: 1px solid #dce8f3;
+    background: #f7fbff;
+    color: #315676;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.ready-question:hover {
+    background: #e7f3ff;
+    border-color: #9bcaf0;
+}
+
+
+/* =========================================
+   РОБОТТЫҢ ЖЕКЕ ТЕРЕЗЕСІ
+========================================= */
+
+.avatar-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(10, 30, 55, 0.7);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.avatar-modal.show {
+    display: flex;
+}
+
+.avatar-modal-content {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    animation: modalOpen 0.3s ease;
+}
+
+@keyframes modalOpen {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.close-avatar {
+    position: absolute;
+    right: 15px;
+    top: 8px;
+    border: none;
+    background: none;
+    font-size: 32px;
+    color: #52677d;
+}
+
+.avatar-large {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto 15px;
+}
+
+.avatar-modal-content h3 {
+    color: #15568e;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.avatar-modal-content p {
+    color: #66778b;
+}
+
+
+/* =========================================
+   БІЛІМДІ ТЕКСЕРУ ТЕСТІ
+========================================= */
+
+.quiz-section {
+    background: #ffffff;
+}
+
+.quiz-container {
+    max-width: 750px;
+    margin: 30px auto 0;
+    background: #f8fbff;
+    border: 1px solid #e0eaf5;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(30, 70, 110, 0.06);
+}
+
+.quiz-progress {
+    color: #1475c5;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.quiz-container h3 {
+    color: #244e73;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.quiz-answers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.answer-option {
+    text-align: left;
+    padding: 14px 17px;
+    border: 1px solid #d8e5f2;
+    border-radius: 10px;
+    background: white;
+    color: #3b536c;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.answer-option:hover:not(:disabled) {
+    background: #eaf4ff;
+    border-color: #8fc5f0;
+}
+
+.answer-option:disabled {
+    cursor: default;
+}
+
+.answer-option.correct {
+    background: #e1f7eb;
+    border-color: #48b77b;
+    color: #176a3e;
+}
+
+.answer-option.incorrect {
+    background: #ffe8e8;
+    border-color: #e68b8b;
+    color: #a83232;
+}
+
+.quiz-score {
+    font-size: 45px;
+    font-weight: bold;
+    color: #1475c5;
+    text-align: center;
+    margin: 20px 0;
+}
+
+#quiz-result {
+    text-align: center;
+    color: #52677d;
+}
+
+#quiz-result .main-button {
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   БАЙЛАНЫС БӨЛІМІ
+========================================= */
+
+.contacts-section {
+    background: #edf5fd;
+}
+
+.contacts-section .cards {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+
+/* =========================================
+   ТӨМЕНГІ БӨЛІМ
+========================================= */
+
+.footer {
+    background: #123d68;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    color: #d5e6f6;
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   ЭКРАННЫҢ ТӨМЕНГІ ОҢ ЖАҒЫНДАҒЫ РОБОТ
+========================================= */
+
+.floating-assistant {
+    position: fixed;
+    right: 25px;
+    bottom: 20px;
+    z-index: 5000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    animation: robotAppear 1s ease both;
+}
+
+@keyframes robotAppear {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.65);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* РОБОТТЫҢ СӨЙЛЕУ ТЕРЕЗЕСІ */
+
+.robot-speech-bubble {
+    display: none;
+    max-width: 270px;
+    background: white;
+    color: #244e73;
+    padding: 13px 17px;
+    border-radius: 16px 16px 3px 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    box-shadow: 0 5px 25px rgba(20, 70, 120, 0.17);
+    border: 1px solid #d9eafa;
+    animation: bubbleAppear 0.35s ease;
+}
+
+.robot-speech-bubble.visible {
+    display: block;
+}
+
+@keyframes bubbleAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* РОБОТ БАТЫРМАСЫ */
+
+.floating-robot-button {
+    position: relative;
+    width: 105px;
+    height: 105px;
+    border: 3px solid #b8dafa;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #ffffff, #e5f3ff);
+    box-shadow: 0 7px 25px rgba(20, 90, 150, 0.2);
+    padding: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.floating-robot-button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 30px rgba(20, 90, 150, 0.3);
+}
+
+.floating-robot-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.floating-robot-button.robot-active {
+    border-color: #1684d8;
+}
+
+.floating-robot-button.robot-speaking {
+    animation: robotSpeaking 1.5s infinite ease-in-out;
+}
+
+@keyframes robotSpeaking {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 7px 25px rgba(20, 90, 150, 0.2);
+    }
+
+    50% {
+        transform: scale(1.07);
+        box-shadow: 0 0 0 9px rgba(22, 132, 216, 0.12);
+    }
+}
+
+
+/* РОБОТТЫҢ ЖҰМЫС КҮЙІ */
+
+.robot-status-dot {
+    position: absolute;
+    top: 3px;
+    right: 5px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #9aa8b8;
+    border: 2px solid white;
+    z-index: 2;
+}
+
+.robot-status-dot.active {
+    background: #22b879;
+    box-shadow: 0 0 8px rgba(34, 184, 121, 0.5);
+}
+
+
+/* ДАУЫС БЕЛГІСІ */
+
+.robot-sound-icon {
+    position: absolute;
+    bottom: -3px;
+    right: -4px;
+    width: 31px;
+    height: 31px;
+    border-radius: 50%;
+    background: #1475c5;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    border: 2px solid white;
+}
+
+
+/* =========================================
+   МОБИЛЬДІК ҚҰРЫЛҒЫЛАРҒА БЕЙІМДЕУ
+========================================= */
+
+@media (max-width: 900px) {
+
+    .navigation {
+        gap: 13px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .hero-text h1 {
+        font-size: 43px;
+    }
+
+    .robot-image {
+        max-width: 340px;
+        height: 340px;
+    }
+
+    .contacts-section .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .header-content {
+        justify-content: center;
+        padding: 15px 0;
+    }
+
+    .navigation {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 17px;
+        margin-left: 0;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .hero-text h2 {
+        font-size: 21px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .robot-image {
+        max-width: 290px;
+        height: 290px;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contacts-section .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-container {
+        padding: 15px;
+    }
+
+    .chat-messages {
+        height: 320px;
+    }
+
+    .message {
+        max-width: 90%;
+    }
+
+    .chat-form {
+        flex-wrap: wrap;
+    }
+
+    .chat-form input {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .send-button {
+        flex: 1;
+    }
+
+    .voice-controls {
+        flex-direction: column;
+    }
+
+    .voice-chat-button,
+    .avatar-button {
+        width: 100%;
+    }
+
+    .quiz-container {
+        padding: 18px;
+    }
+
+    .quiz-container h3 {
+        font-size: 18px;
+    }
+
+    .floating-assistant {
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .floating-robot-button {
+        width: 78px;
+        height: 78px;
+    }
+
+    .robot-speech-bubble {
+        max-width: 220px;
+        font-size: 12px;
+        padding: 10px 13px;
+    }
+}

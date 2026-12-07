@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="АДАЛ ТАҢДАУ – сыбайлас жемқорлыққа қарсы құқықтық сауаттылықты арттыруға арналған виртуалды көмекші.">
+
+    <title>АДАЛ ТАҢДАУ | Виртуалды көмекші</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ЖОҒАРҒЫ МӘЗІР -->
+
+<header class="header">
+    <div class="container header-content">
+
+        <nav class="navigation">
+            <a href="#home">Басты бет</a>
+            <a href="#about">Жоба туралы</a>
+            <a href="#assistant">Көмекші</a>
+            <a href="#quiz">Тест</a>
+            <a href="#contacts">Байланыс</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<main>
+
+<!-- БАСТЫ БЕТ -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <span class="hero-label">
+                АДАЛ ҚОҒАМ – ӘДІЛ БОЛАШАҚ
+            </span>
+
+            <h1>АДАЛ ТАҢДАУ</h1>
+
+            <h2>
+                Сыбайлас жемқорлыққа қарсы бірге күресейік!
+            </h2>
+
+            <p>
+                Заңды білу, әділдікті сақтау және адалдықты таңдау –
+                әр азаматтың міндеті.
+            </p>
+
+            <a href="#assistant" class="main-button">
+                Виртуалды көмекшіге өту
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="/robot.png"
+                alt="АДАЛ ТАҢДАУ виртуалды көмекшісі"
+                class="robot-image"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ЖОБА ТУРАЛЫ -->
+
+<section class="about section" id="about">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Жоба туралы
+        </h2>
+
+        <p class="section-description">
+            «АДАЛ ТАҢДАУ» – азаматтардың сыбайлас жемқорлық
+            туралы ақпарат алуына көмектесетін виртуалды көмекші.
+            Жоба құқықтық сауаттылықты арттыруға және адалдық
+            қағидаларын насихаттауға бағытталған.
+        </p>
+
+        <div class="cards">
+
+            <div class="info-card">
+                <h3>Адалдық</h3>
+                <p>
+                    Әрбір азаматтың әділ әрі жауапты әрекет етуі.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>Заңдылық</h3>
+                <p>
+                    Заң талаптарын білу және оларды сақтау.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>Жауапкершілік</h3>
+                <p>
+                    Өз әрекетіне жауап беру және қоғамға үлес қосу.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ВИРТУАЛДЫ КӨМЕКШІ -->
+
+<section class="assistant-section section" id="assistant">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Виртуалды көмекші
+        </h2>
+
+        <p class="section-description">
+            Сұрағыңызды жазыңыз немесе микрофон арқылы қойыңыз.
+            Көмекші сізге қазақ тілінде жауап береді.
+        </p>
+
+        <div class="chat-container">
+
+            <div class="chat-header">
+
+                <div class="chat-robot">
+                    <img
+                        src="/robot.png"
+                        alt="Робот"
+                        class="chat-robot-image"
+                    >
+                </div>
+
+                <div class="chat-title">
+                    <h3>АДАЛ ТАҢДАУ көмекшісі</h3>
+
+                    <span class="online-status">
+                        ● Онлайн көмекші
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+
+                <div class="message bot-message">
+                    Сәлеметсіз бе! Мен – АДАЛ ТАҢДАУ виртуалды
+                    көмекшісімін. Сыбайлас жемқорлық туралы
+                    сұрақтарыңызға жауап беруге дайынмын.
+                </div>
+
+            </div>
+
+            <div class="voice-status" id="voice-status">
+                Робот сізге көмектесуге дайын.
+            </div>
+
+            <form id="chat-form" class="chat-form">
+
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Сұрағыңызды жазыңыз..."
+                    autocomplete="off"
+                >
+
+                <button
+                    type="button"
+                    id="mic-button"
+                    class="mic-button"
+                    title="Дауыспен сұрақ қою"
+                    aria-label="Микрофонды қосу"
+                >
+                    🎤
+                </button>
+
+                <button
+                    type="submit"
+                    id="send-button"
+                    class="send-button"
+                >
+                    Жіберу
+                </button>
+
+            </form>
+
+            <div class="ready-questions">
+
+                <h4>Дайын сұрақтар:</h4>
+
+                <button
+                    type="button"
+                    class="ready-question"
+                    data-question="Сыбайлас жемқорлық дегеніміз не?"
+                >
+                    Сыбайлас жемқорлық дегеніміз не?
+                </button>
+
+                <button
+                    type="button"
+                    class="ready-question"
+                    data-question="Пара талап етілсе не істеу керек?"
+                >
+                    Пара талап етілсе не істеу керек?
+                </button>
+
+                <button
+                    type="button"
+                    class="ready-question"
+                    data-question="1424 нөмірі қандай қызмет көрсетеді?"
+                >
+                    1424 нөмірі қандай қызмет көрсетеді?
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- БІЛІМДІ ТЕКСЕРУ -->
+
+<section class="quiz-section section" id="quiz">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Біліміңізді тексеріңіз
+        </h2>
+
+        <p class="section-description">
+            Сыбайлас жемқорлыққа қарсы білім деңгейіңізді тексеріңіз.
+        </p>
+
+        <div class="quiz-container">
+
+            <div id="quiz-content"></div>
+            <div id="quiz-result"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ПАЙДАЛЫ БАЙЛАНЫСТАР -->
+
+<section class="contacts-section section" id="contacts">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Пайдалы байланыстар
+        </h2>
+
+        <div class="cards">
+
+            <div class="info-card">
+                <h3>1424</h3>
+                <p>
+                    Сыбайлас жемқорлық мәселелері бойынша байланыс.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>eOtinish</h3>
+                <p>
+                    Мемлекеттік органдарға ресми өтініш жолдау.
+                </p>
+                <a
+                    href="https://eotinish.kz/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Сайтқа өту
+                </a>
+            </div>
+
+            <div class="info-card">
+                <h3>102 / 112</h3>
+                <p>
+                    Шұғыл жағдайларда хабарласуға арналған нөмірлер.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>Әділет</h3>
+                <p>
+                    Қазақстан Республикасының заңнамалық құжаттары.
+                </p>
+                <a
+                    href="https://adilet.zan.kz/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Сайтқа өту
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ТӨМЕНГІ БӨЛІК -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <h3>АДАЛ ТАҢДАУ</h3>
+
+        <p>
+            Адалдық – әр адамның таңдауы!
+        </p>
+
+        <p>
+            © 2026 АДАЛ ТАҢДАУ жобасы
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- ЭКРАННЫҢ ТӨМЕНГІ ОҢ ЖАҒЫНДАҒЫ РОБОТ -->
+
+<div class="floating-assistant" id="floating-assistant">
+
+    <div
+        class="robot-speech-bubble"
+        id="robot-speech-bubble"
+    >
+        Сәлеметсіз бе! Мен сізге көмектесуге дайынмын.
+    </div>
+
+    <button
+        type="button"
+        id="floating-robot-button"
+        class="floating-robot-button"
+        aria-label="Роботтың дауысын қосу немесе тоқтату"
+        title="Соңғы жауапты тыңдау үшін роботты басыңыз"
+    >
+
+        <span
+            class="robot-status-dot"
+            id="robot-status-dot"
+        ></span>
+
+        <img
+            src="/robot.png"
+            alt="АДАЛ ТАҢДАУ виртуалды роботы"
+        >
+
+        <span
+            class="robot-sound-icon"
+            id="robot-sound-icon"
+        >
+            🔈
+        </span>
+
+    </button>
+
+</div>
+
+
+<!-- JAVASCRIPT ФАЙЛЫ -->
+
+<script src="app.js"></script>
+
+</body>
+</html>
